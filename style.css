@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(31, 31, 31);
+}
+
+.container{
+    margin-top: 120px;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator{
+    background-color: rgb(66, 65, 65);
+    height: 85vmin;
+    width: 60vmin;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.val{
+    width: 440px;
+    height: 100px;
+    color: white;
+    font-size: 70px;
+    background-color: rgb(3, 72, 2);
+    border-radius: 10px;
+}
+
+button{
+    width: 13vmin;
+    height: 11vmin;
+    border-radius: 10px;
+    border: none;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.ac{
+    background-color: rgb(109, 109, 109);
+}
+
+.bkt{
+    background-color: rgb(109, 109, 109);
+}
+
+.mod{
+    background-color: rgb(109, 109, 109);
+}
+
+.div{
+    background-color: rgb(255, 162, 0);
+}
+
+.mul{
+    background-color: rgb(255, 162, 0);
+}
+
+.sub{
+    background-color: rgb(255, 162, 0);
+}
+
+.add{
+    background-color: rgb(255, 162, 0);
+}
+
+.equalto{
+    background-color: rgb(255, 162, 0);
+}
+
+.cut{
+    background-color: rgb(255, 162, 0);
+}
+
